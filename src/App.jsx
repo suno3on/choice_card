@@ -3,17 +3,16 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 
 const prizes = [
-	{ name: "双面架", probability: 3, emoji: "📋" },
-	{ name: "表情扇子", probability: 3, emoji: "🪭" },
-	{ name: "龙图扇子", probability: 3, emoji: "🪭" },
-	{ name: "表情包发卡", probability: 5, emoji: "🎁" },
-	{ name: "小立牌", probability: 6, emoji: "🎁" },
-	{ name: "便利贴", probability: 6, emoji: "🎁" },
-	{ name: "篮球机", probability: 6, emoji: "🎁" },
-	{ name: "粘粘手", probability: 8, emoji: "🎁" },
-	{ name: "竹蜻蜓", probability: 10, emoji: "🎁" },
-	{ name: "小饼干", probability: 15, emoji: "🎁" },
-	{ name: "姑娘/小生，没有中奖，再接再厉哦", probability: 35, emoji: "🙈" },
+	{ name: "双面架", probability: 5, emoji: "📋" },
+	{ name: "表情扇子", probability: 5, emoji: "🪭" },
+	{ name: "龙图扇子", probability: 5, emoji: "🪭" },
+	{ name: "表情包发卡", probability: 8, emoji: "🎁" },
+	{ name: "小立牌", probability: 8, emoji: "🎁" },
+	{ name: "便利贴", probability: 8, emoji: "🎁" },
+	{ name: "篮球机", probability: 10, emoji: "🎁" },
+	{ name: "粘粘手", probability: 10, emoji: "🎁" },
+	{ name: "竹蜻蜓", probability: 15, emoji: "🎁" },
+	{ name: "小饼干", probability: 26, emoji: "🎁" },
 ];
 
 // 根据概率生成奖品数组
